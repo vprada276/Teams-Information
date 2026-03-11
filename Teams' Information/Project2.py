@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="Soccer Teams Data", page_icon="⚽", layout="wide")
 
 #API
-API_TOKEN = "49bfb5d6933849ae9693b3998a1c9611"
+API_TOKEN = "API_TOKEN"
 headers = {"X-Auth-Token": API_TOKEN}
 
 #Functions
